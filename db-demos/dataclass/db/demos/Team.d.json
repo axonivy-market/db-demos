@@ -1,0 +1,14 @@
+{
+  "$schema" : "https://json-schema.axonivy.com/14.0/project/data-class.json",
+  "simpleName" : "Team",
+  "namespace" : "db.demos",
+  "fields" : [ {
+    "name" : "foundationDay",
+    "type" : "Date"
+  }, {
+    "name" : "teamname"
+  }, {
+    "name" : "tid",
+    "type" : "Integer"
+  } ]
+}

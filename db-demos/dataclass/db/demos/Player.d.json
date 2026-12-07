@@ -1,0 +1,22 @@
+{
+  "$schema" : "https://json-schema.axonivy.com/14.0/project/data-class.json",
+  "simpleName" : "Player",
+  "namespace" : "db.demos",
+  "fields" : [ {
+    "name" : "birthday",
+    "type" : "Date"
+  }, {
+    "name" : "favoritecolor"
+  }, {
+    "name" : "id",
+    "type" : "Integer"
+  }, {
+    "name" : "name"
+  }, {
+    "name" : "pid",
+    "type" : "Integer"
+  }, {
+    "name" : "team",
+    "type" : "db.demos.Team"
+  } ]
+}

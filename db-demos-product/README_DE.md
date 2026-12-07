@@ -1,3 +1,7 @@
 # Datenbank-Demo
 
-Axon Ivy's Datenbank-Demo zeigt, wie man Daten aus Datenbanktabellen erstellt, liest, aktualisiert und löscht. Mit Hilfe von Datenbankaktivitäten kannst Du bestehende Datenbanken perfekt integrieren.
+Die Datenbank-Demo von Axon Ivy zeigt, wie Du Daten in Datenbanktabellen erstellst, liest, aktualisierst und löschst. Mit Datenbankaktivitäten kannst Du bestehende Datenbanken einfach integrieren.
+
+## Demo
+
+![Screenshot](images/screenshot.png)

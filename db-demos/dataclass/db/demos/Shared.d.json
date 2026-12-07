@@ -1,0 +1,18 @@
+{
+  "$schema" : "https://json-schema.axonivy.com/14.0/project/data-class.json",
+  "simpleName" : "Shared",
+  "namespace" : "db.demos",
+  "fields" : [ {
+    "name" : "player",
+    "type" : "db.demos.Player"
+  }, {
+    "name" : "players",
+    "type" : "List<db.demos.Player>"
+  }, {
+    "name" : "team",
+    "type" : "db.demos.Team"
+  }, {
+    "name" : "teams",
+    "type" : "List<db.demos.Team>"
+  } ]
+}
